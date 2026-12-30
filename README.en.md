@@ -6,7 +6,7 @@ Vigil keeps foreign programs from quietly reading your passwords, sessions and w
 
 ## Download
 
-`Vigil-Setup.exe` is on the [releases](https://github.com/Davlatyarov/vigil-releases/releases/latest) page. If it is empty, the first version has not been published yet.
+`Vigil-Setup.exe` is on the [releases](https://github.com/Davlatyarov/vigil-releases/releases/latest) page.
 
 The file does not carry a paid publisher's signature yet, so Windows may warn about an unknown program. Download Vigil only from here.
 
@@ -35,10 +35,11 @@ Open the journal, right-click the entry and choose what to do. Trust only progra
 - Find and remove viruses.
 - Notice malicious code inside the browser or messenger itself, or fake extensions.
 - Protect against a program that already has administrator rights and switches the protection off.
+- Fool someone who has studied Vigil and looks for its decoys. Their names, dates and content differ on every computer and cannot be worked out, but similar names can be guessed.
 - Guard several users of one computer: it protects the one who installed it.
 
 ## Removal
 
 Windows Settings → Apps → Vigil → Uninstall. The program, decoys, journal and scheduled task disappear, and the Windows settings go back to what they were.
 
-Terms: [LICENSE.en.txt](LICENSE.en.txt). Your data: [PRIVACY.en.md](PRIVACY.en.md).
+The code is open under the [GNU GPL, version 3](LICENSE) and lives in the repository [vigil](https://github.com/Davlatyarov/vigil). How to report a vulnerability: [SECURITY.md](https://github.com/Davlatyarov/vigil/blob/main/SECURITY.md). Licenses of the code of others: [THIRD-PARTY.txt](THIRD-PARTY.txt). Your data: [PRIVACY.en.md](PRIVACY.en.md).
