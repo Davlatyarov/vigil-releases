@@ -1,3 +1,7 @@
+> **Vigil has moved: https://github.com/Davlatyarov/vigil**
+>
+> New versions, the source code and bug reports are there now. This repository is archived and only kept so that old versions (2.12.0 and earlier) can update.
+
 # Vigil
 
 [Русский](README.md)
